@@ -3,4 +3,4 @@ opencv-python
 scikit-learn
 pandas
 matplotlib
-pygame
+pygame-ce
