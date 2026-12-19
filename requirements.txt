@@ -1,0 +1,6 @@
+# Local CPU dependencies for football tactical analytics
+opencv-python
+scikit-learn
+pandas
+matplotlib
+pygame
